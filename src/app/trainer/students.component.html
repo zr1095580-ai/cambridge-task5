@@ -1,0 +1,1 @@
+<h2>My Students</h2><div class="stats">@for(s of view.myStudents();track s.id){<article class="panel"><h3>{{s.fullName}}</h3><p>{{s.email}}</p><p>{{s.phone}}</p></article>}@empty{<p>No students linked through certificates.</p>}</div>

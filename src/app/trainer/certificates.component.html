@@ -1,0 +1,1 @@
+<h2>My Certificates</h2><div class="stats">@for(c of view.myCertificates();track c.id){<article class="panel"><h3>Certificate #{{c.id}}</h3><p>{{view.studentName(c.studentId)}}</p><p>{{view.courseName(c.courseId)}}</p><p>{{c.status}}</p></article>}@empty{<p>No related certificates.</p>}</div>

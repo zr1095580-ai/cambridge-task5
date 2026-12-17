@@ -1,0 +1,2 @@
+import {Injectable,signal} from '@angular/core';
+@Injectable({providedIn:'root'}) export class PointsService {private state=signal({certificateWeight:1,hourWeight:1});readonly weights=this.state.asReadonly();update(certificateWeight:number,hourWeight:number){if(![certificateWeight,hourWeight].every(x=>Number.isFinite(x)&&x>=0))throw new Error('Weights must be nonnegative.');this.state.set({certificateWeight,hourWeight});}calculate(count:number,hours:number){const w=this.weights();return count*w.certificateWeight+hours*w.hourWeight;}}

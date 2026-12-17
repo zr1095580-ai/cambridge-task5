@@ -1,0 +1,14 @@
+.directory { max-width: 1120px; margin: auto; padding: 40px 24px; }
+h2 { color: #142b49; margin-top: 0; }
+label { display: block; font-weight: bold; margin-bottom: 6px; }
+input { width: 100%; max-width: 420px; padding: 12px; border: 1px solid #8797aa; border-radius: 6px; font: inherit; margin-bottom: 24px; }
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.record-card { background: white; border: 1px solid #d7e0ea; border-radius: 10px; padding: 22px; transition: box-shadow .2s, transform .2s; min-width: 0; }
+.record-card:hover { box-shadow: 0 5px 18px #142b4920; transform: translateY(-3px); }
+.record-card h3 { color: #234e7e; margin-top: 0; }
+.record-card p { margin: 8px 0; }
+.status { color: #17603b; font-weight: bold; }
+.empty-message { grid-column: 1 / -1; padding: 18px; background: white; border: 1px solid #d7e0ea; border-radius: 6px; }
+@media(max-width:800px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.card-grid{grid-template-columns:1fr}.directory{padding:28px 16px}}
+@media(prefers-reduced-motion:reduce){.record-card{transition:none}}

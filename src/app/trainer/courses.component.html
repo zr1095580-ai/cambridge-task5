@@ -1,0 +1,1 @@
+<h2>My Courses</h2><div class="stats">@for(c of view.myCourses();track c.id){<article class="panel"><h3>{{c.title}}</h3><p>{{c.description}}</p><p>{{c.trainingHours}} hours</p><p>{{c.startDate}} – {{c.endDate}}</p></article>}@empty{<p>No assigned courses.</p>}</div>

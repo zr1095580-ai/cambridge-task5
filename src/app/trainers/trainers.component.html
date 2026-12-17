@@ -1,0 +1,8 @@
+<section class="directory"><h2>Accredited Trainers</h2><label for="trainer-search">Search trainers by name</label><input id="trainer-search" type="search" placeholder="Enter a trainer name" [value]="query" (input)="onSearch($event)"><div class="card-grid" aria-live="polite">
+@if (filtered.length === 0) { <p class="empty-message">{{ query.trim() ? 'No matching trainers found.' : 'No accredited trainers are available.' }}</p> } @else {
+@for (item of filtered; track item.id) { <article class="record-card"><h3>{{ item.name }}</h3><p><strong>Specialization: </strong><span>{{ item.specialization }}</span></p>
+<p><strong>Training center: </strong><span>{{ centerName(item.trainingCenterId) }}</span></p>
+<p><strong>Accreditation status: </strong><span class="status">{{ item.accreditationStatus }}</span></p>
+<p><strong>Accreditation date: </strong><span>{{ item.accreditationDate }}</span></p>
+</article> }
+}</div></section>
